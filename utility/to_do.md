@@ -17,6 +17,8 @@ kanban-plugin: list
 - [ ] [[combat_hitLocations|Hit Locations]] Create mermaid chart
 - [ ] Check https://discord.com/channels/@me/1507762010367201351/1549126436106014751 (Outgunned) mechanics. Progression is cool because it happens just before the dramatic boss fight
 - [ ] Holy Mountain Shaker, an adventure for OSE has a cool section on point crawls that I feel we can import almost unchanged to DC
+- [ ] https://ludonarrativedissidents.com
+	Check to see if I use future conditional tense
 
 
 ## To Do
@@ -41,6 +43,7 @@ kanban-plugin: list
 - [ ] list of traits within [[mechanic_itemTraits|Traits]]
 - [ ] Do a file just for p127 (creating npcs on the fly)
 - [ ] Chase / race mechanics using distances. Tie in [[mechanics_vehicle]]
+- [ ] import p 109 ranged combat graph
 
 
 ## WIP

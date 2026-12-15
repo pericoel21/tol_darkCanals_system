@@ -17,9 +17,9 @@ description: Armour protects a specific part of the body, and it can be layered
 Armour has a level, from 1 to 4, which corresponds with a [[mechanic_injury|Level of Injury]]
 .
 ## Using Armour
-When a PC receives an [[mechanic_injury|Injury]] on a [[combat_hitLocations|Hit Location]] which is protected by armour, compare the armour level to the [[mechanic_injury|Injury Level]]:
+When a character receives an [[mechanic_injury|Injury]] on a [[combat_hitLocations|Hit Location]] which is protected by armour, compare the armour level to the [[mechanic_injury|Injury Level]]:
 - If the Armour Level is greater, the [[mechanic_injury|Injury]] is disregarded.
-- Else, the Armour Level is subtracted from the [[mechanic_injury|Injury Level]]. The resulting number is the [[mechanic_injury|Level of the Injury]] that the PC receives.
+- Else, the [[mechanic_injury|Level of the Injury]] that the character receives is how much the [[mechanic_injury|Injury Level]] exceeds the Armour Level (`Injury Level - Armour Level`).
 
 ### Armour damage
 > See [[mechanic_armourRepair|Repairing Armour]]

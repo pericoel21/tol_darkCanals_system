@@ -28,6 +28,12 @@ kanban-plugin: board
 - [ ] p128 repeats the first box (random encounters) outside the box inm the same page
 - [ ] PC sheet: lots of flipping from skills to proficiencies
 - [ ] Dungeoneering: How do I track time / distances?
+- [ ] [[mechanic_complex_actions|Complex Actions]] vs [[mechanic_complexity|Complexity]]: possible confusing terms
+- [ ] Healing in book -> talking about attr damage recoveri: confusing sentence
+- [ ] [[mechanic_parallel_actions|Parallel Actions]] added the option for an NPC to set the difficulty with two skills
+- [ ] [[mechanics_serial_actions|Serial Actions]]: Is difficulty always global?
+- [ ] [[mechanics_serial_actions|Serial Actions]]: Make a requirement: actions must be similar, to justify the same dice pool.
+- [ ] Contacts vs core contacts... Difficult to follow, maybe it would benefit for a higher level explaination first
 
 
 ## Spirit of the Law

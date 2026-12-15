@@ -20,7 +20,7 @@ When a character **moves further from [[range_engaged|Engaged range]]** with an 
 After a Disengage attack is performed (successful or not), **no other [[combat_reactionsAndCounteractions|Reactions or Counteractions]] can be taken.**
 
 ## PC Disengagement
-If a PC wants to retreat from [[combat_distance|Engaged Range]] with an enemy, or move past an enemy within striking distance, [[mechanic_rollResolution|Roll]] [[skill_mobility|MOBILITY]].
+If a PC wants to retreat from [[combat_distance|Engaged Range]] with an enemy, or move past an enemy within striking distance, [[mechanic_rollResolution|Roll]] [[skill_mobility|MOBILITY]] vs the enemy's [[skill_mobility|MOBILITY]].
 
 
 | Roll                                                         | Result                                                                                      |

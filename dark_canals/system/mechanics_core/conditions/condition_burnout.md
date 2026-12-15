@@ -17,6 +17,8 @@ description: Damage of a character's Empathy due to lack of Resolve
 ## Effect
 Burnout reduces a Character's [[attribute_empathy|EMPATHY]] by one per level.
 
+When a PC marks all their Burnout boxes, they suffer a [[mechanic_breakdown|Breakdown]].
+
 ## Gaining Burnout
 You suffer Burnout if a [[stat_stress|Stress Response]] roll (that otherwise would have succeeded) to fail.
 

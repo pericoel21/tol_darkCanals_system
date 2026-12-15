@@ -22,7 +22,7 @@ A character dies if they...
 - ...mark out all the boxes of the [[condition_starvation|Starvation]], [[condition_dehydration|Dehydration]] or [[condition_exposure|Exposure]] [[mechanic_conditions|Conditions]].
 
 ## Retriving the Corpse
-- PCs get one [[mechanic_coin|COIN]] by bringing the corpse to one of the [[mechanic_coreContact|Core Contacts]] of the late PC.
+- PCs get one [[mechanic_coin|COIN]] by bringing the corpse to one of the [[mechanic_contact|Core Contacts]] of the late PC.
 - Retrieving the corpse allows for a Funeral to happen.
 
 ## Weight of a Corpse

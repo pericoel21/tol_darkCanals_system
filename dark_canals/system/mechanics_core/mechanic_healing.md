@@ -7,15 +7,17 @@ aliases:
   - Natural Healing
   - Mediacal Care
 connections:
+  - "[[mechanic_attributeDamage|Attribute Damage]]"
+  - "[[mechanic_injury|Injury]]"
 description: Natural healing is slow, and surgery is complicated or expensive
 ---
 # `= this.file.aliases[0]`
 > `= this.description`.
 
+When an [[mechanic_injury|Injury]] heals, the [[mechanic_attributeDamage|Attribute Damage]] attached to the injury is also cleared.
+
 ## Natural Healing
 If a character has any [[mechanic_injury|Injury]], at the beginning of each week they roll [[skill_endure|ENDURE]].
-- When an [[mechanic_injury|Injury]] is healed, it is downgraded one step.
-- When a `MINOR` [[mechanic_injury|Injury]] is downgraded, it heals completely.
 
 The level of [[mechanic_injury|Injury]] that is healed depends on the [[mechanic_difficulty|Difficulty]] of the roll:
 - [[mechanic_rollResolution|Roll]] [[skill_endure|ENDURE]] just once.
@@ -29,6 +31,10 @@ The level of [[mechanic_injury|Injury]] that is healed depends on the [[mechanic
 | `EASY`                              | `MINOR`, `SERIOUS`                       |
 | `AVERAGE`                           | `MINOR`, `SERIOUS`, `SEVERE`             |
 | `HARD`                              | `MINOR`, `SERIOUS`, `SEVERE`, `CRITICAL` |
+
+
+- When an [[mechanic_injury|Injury]] is healed, it is downgraded one step.
+- When a `MINOR` [[mechanic_injury|Injury]] is downgraded, it heals completely.
 
 ## Medical Care
 When a character provides Medical Care:
