@@ -3,7 +3,7 @@ tags:
   - item
   - core
 aliases:
-  - Writing Kit
+  - Writing Set
 connections:
 description: Parchment, ink & quill for writing
 item-size: 1
