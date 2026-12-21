@@ -24,7 +24,10 @@ Running out of Resolve causes a level of the [[condition_burnout|Burnout]] [[mec
 ![[condition_burnout#Effect|Burnout]]
 
 ## Recovering Resolve
-Once per day, a PC might [[mechanic_recoverResolve|recover one Resolve]] by Carousing, or in special occasions, by visiting a place of great Natural Beauty.
+Once per day, a PC might [[mechanic_recoverResolve|recover one Resolve]] by:
+- Carousing: Spending one [[mechanic_coin|COIN]] and one [[mechanic_watches|Watch]] in an appropiate place.
+- Visiting a place of great Natural Beaut (special occasions, once a year).
+
 
 ## Resolve at PC creation
 The starting and maximum Resolve for a PC equals the average of their [[attribute_wits|WITS]] and [[attribute_empathy|EMPATHY]] scores, rounding up, plus one.

@@ -19,11 +19,10 @@ When a PC trains a [[mechanic_skills|Skills]], they must:
 ### Tutors
 Once a [[mechanic_skills|Skill]] reaches level 3, a tutor is needed to keep progressing.  Each session of training costs [[mechanic_coin|COIN]].
 
-## Using XP from training
-Training grants the PC one [[xp|XP]] in the selected [[mechanic_skills|Skill]]:
+## XP
+Training grants the PC one [[mechanic_xp|XP]] in the selected [[mechanic_skills|Skill]]:
 - Mark it with the first letter of the [[mechanic_skills|Skill]] in the next available XP box in the character sheet.
-- If no box is available, the new letter replaces the oldest entry (even if it is gained by means different than Skill Training).
-- Keep track of the oldest XP box with a paper clip or a mark.
+- If no box is available, the new letter replaces any other entry.
 
 ### Leveling Up a Skill
 Once the PC has 10 XP boxes filled for one specific [[mechanic_skills|Skill]], erase them and increase the [[mechanic_skills|Skill]] by one.

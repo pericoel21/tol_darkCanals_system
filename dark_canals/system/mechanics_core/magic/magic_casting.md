@@ -36,7 +36,7 @@ description: Casting requires a full turn, a visual description, and the use of 
 	- [[mechanic_attributes|Attribute]] used:
 		- [[skill_reason|REASON]] for [[wizards]].
 		- [[skill_insight|INSIGHT]] for [[chosen]].
-	- Substitute [[stress die]] equal to the [[magic_spellLevel]].
+	- Substitute [[stat_stress|Stress Dice]] equal to the [[magic_spellLevel|Spell Level]].
 	- If using one [[magic_forms|Form]] or [[magic_techniques|Technique]] outside the caster's [[mechanic_profficiencies|Proficiencies]], roll only with the corresponding [[mechanic_attributes|Attribute]].
 	- If using more than one [[magic_forms|Form]] or [[magic_techniques|Technique]] outside the caster's [[mechanic_profficiencies|Proficiencies]], the spell fails.
 

@@ -5,7 +5,7 @@ tags:
 aliases:
   - Booze
 connections:
-  - "[[carousing]]"
+  - "[[mechanic_carousing]]"
   - "[[condition_dehydration|Dehydration]]"
   - "[[stat_stress|Stress]]"
 description: Reduces stress to zero but causes dehydration

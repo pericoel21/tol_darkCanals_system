@@ -48,7 +48,9 @@ There is no one in the current [[mechanic_settlements|Settlement]] who wants to 
 - You can try again in the current [[mechanic_settlements|Settlement]] in one week’s time.
 
 #### Succeeding the Roll
-You may exchange the Artefact or the Trade Goods for one [[mechanic_coin|COIN]], doubling the [[mechanic_coin|COIN]] for each level of success higher than the Difficulty, to a maximun of four [[mechanic_coin|COIN]].
+You may exchange the Artefact or the Trade Goods for one [[mechanic_coin|COIN]].
+
+You can [[mechanic_rollResolution|Roll]] [[skill_appeal|APPEAL (EMPATHY)]] (against the same [[mechanic_difficulty|Difficulty]]), doubling the [[mechanic_coin|COIN]] for each level of success, to a maximun of four [[mechanic_coin|COIN]].
 
 | Degree of Success | Coin |
 | ----------------- | ---- |
